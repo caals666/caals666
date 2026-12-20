@@ -1,32 +1,39 @@
 # Hi, I'm Sriram Ettikala 👋
 
-Computer Science undergraduate building backend systems in Java and Spring Boot. I like problems where performance, reliability, and correctness matter, and I learn by building things from scratch and measuring them.
+**Computer Science · Java Spring Boot Back-End Development**
 
-## 🔥 Featured Projects
+I have primarily worked on back-end Java applications using Spring Boot, and really enjoy tackling challenging performance and accuracy related problems.
 
-### [TradeFlow](https://github.com/caals666/TradeFlow) *(in progress)*
-A microservices-based trading platform built with Spring Boot and orchestrated with Docker Compose.
-- Separate services for **users**, **orders**, **portfolio**, **market data**, **notifications**, and an **AI service**, all behind an **API gateway**
-- User service with Bcrypt password hashing and a layered controller / service / repository structure
-- **Stack:** Java, Spring Boot, Docker Compose
+## 🔥 Featured
 
-### [redis](https://github.com/caals666/redis)
-A Redis-compatible in-memory server built from scratch in Java 21: RESP protocol, virtual threads, and key expiry.
-- Supports `GET`, `SET` (with expiry), `DEL`, `EXISTS`, `ECHO`, `PING`, and `INFO`; works with the standard `redis-cli` and `redis-benchmark`
-- Profiled and optimised step by step: **~42k → ~80k req/s** (removed logging, `TCP_NODELAY`, 64 KB buffers), then **~80k → ~500k req/s pipelined** (one read syscall per batch)
-- **Stack:** Java 21, Maven, virtual threads, `ConcurrentHashMap`
+### [TradeFlow](https://github.com/caals666/TradeFlow)
+Spring Boot based trading microservice(s) application, containerised with Docker Compose. The application comprises the following microservices: users, orders, portfolios, markets, alerts, AI.
 
-## 🧪 Other Projects
+**Tech stack:** Java, Spring Boot, Docker Compose
 
-- **[weather-spring](https://github.com/caals666/weather-spring)**: Weather API wrapper using Spring Boot with Redis cache-aside (Spring Cache) over Visual Crossing, plus a React UI and Docker Compose
-- **[ai-podcast-rag](https://github.com/caals666/ai-podcast-rag)**: Turns a YouTube link into clickable chapter timestamps using yt-dlp, Whisper, Groq, and sentence-transformers
-- **[rag-cyber-defense](https://github.com/caals666/rag-cyber-defense)**: Retrieval-Augmented Generation for cyber defense, built with a team of 5 for NGIT Project School
+### [Redis](https://github.com/caals666/redis)
+An in-memory data store implemented in Java 21 with virtual thread support and TTL functionality. GET, SET, DEL, EXISTS, ECHO, PING (and INFO) commands are supported, and it is compatible with `redis-cli` and `redis-benchmark`.
+
+**Technologies used:** Java 21, Maven, virtual threads, ConcurrentHashMap
+
+## 🧪 Other
+
+### [weather-spring](https://github.com/caals666/weather-spring)
+Spring Boot based Weather API, caching data obtained from Visual Crossing using Redis.
+
+**Technologies:** Java, Spring Boot, Redis (Spring Cache), React, Docker Compose
+
+### [ai-podcast-rag](https://github.com/caals666/ai-podcast-rag)
+Utility to generate timestamped hyperlinks for YouTube videos. It uses yt-dlp to get video data, Whisper and Groq to transcribe videos, and sentence-transformers for matching.
+
+### [rag-cyber-defense](https://github.com/caals666/rag-cyber-defense)
+A retrieval-augmented generation system for cyber defense, built by a team of 5 for NGIT Project School.
 
 ## 🛠️ Technologies
 
 - **Languages:** Java, Python, JavaScript
-- **Backend:** Spring Boot, Redis, REST APIs, Docker, Flask, FastAPI
-- **Web:** React, Next.js
+- **Backend:** Spring Boot, Redis, REST APIs, Docker
+- **Web:** React
 
 ## 🎓 Education
 
